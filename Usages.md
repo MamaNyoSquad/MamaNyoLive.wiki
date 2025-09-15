@@ -20,7 +20,7 @@ This function opens the Lower Third, with the default lower ticker values and cl
 
 This function modifies the lower ticker values to be the user-inputted ones. In addition, they will be shown in an infinite cycle, which is dependent on the number of values in each ticker.
 
-**IMPORTANT:** Each value must be encapsulated in backticks (eg. `` `[your text here]` ``) as they will be rendered using [`innerHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML).
+**IMPORTANT:** Each value must be encapsulated in backticks (eg. `` `[your text here]` ``) as they will be rendered using [`innerHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML), which will be useful for date and time.
 
 ## `openHdl("headline", "description")`
 
