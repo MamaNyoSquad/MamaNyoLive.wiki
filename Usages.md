@@ -1,6 +1,6 @@
 # Before you Begin
 
-Make sure OBS or your preferred software is configured to use browser sources and its DevTools on `localhost`. For more information, you may refer to our [Getting Started documentation](https://github.com).
+Make sure OBS or your preferred software is configured to use browser sources and its DevTools on `localhost`. For more information, you may refer to our [Getting Started documentation](https://github.com/MamaNyoSquad/MamaNyoLive/wiki/Getting-Started).
 
 # Lower Thirds
 
