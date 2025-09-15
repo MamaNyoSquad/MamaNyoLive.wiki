@@ -1,4 +1,4 @@
-![#MamaNyoSquad LIVE](https://github.com/MamaNyoSquad/MamaNyoLive/blob/deploy/md_files/MamaNyoLive.png?raw=true)
+![#MamaNyoSquad LIVE](https://github.com/MamaNyoSquad/MamaNyoLive/blob/deploy/md_files/MamaNyoLive_bg.png?raw=true)
 
 # Welcome to **#MamaNyoSquad LIVE!**
 
