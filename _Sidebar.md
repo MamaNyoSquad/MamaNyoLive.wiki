@@ -8,7 +8,7 @@
 * [#MamaNyoSquad Publishing](https://mamanyosquad.github.io/publishing) &#x2197;
   * [X](https://x.com/VenusVIDiaries) &#x2197;
 * [#MamaNyoVotesPH](https://mamanyosquad.github.io/MamaNyoVotesPH) &#x2197;
-  * [GitHub](https://github.com/MamaNyoSquad/MamaNyoVotesPH)
+  * [GitHub](https://github.com/MamaNyoSquad/MamaNyoVotesPH) &#x2197;
 
 **The SquadMates**
 
